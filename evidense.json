@@ -1,0 +1,18 @@
+[
+  {
+    "id": "e1",
+    "content": "용의자 A는 사건 당일 22시까지 연구실에 있었다고 주장함.",
+    "level": 1,
+    "character": "A",
+    "type": "alibi",
+    "embedding": []
+  },
+  {
+    "id": "e2",
+    "content": "현장에서 발견된 안경테는 용의자 B의 것과 동일함.",
+    "level": 2,
+    "character": "B",
+    "type": "evidence",
+    "embedding": []
+  }
+]
